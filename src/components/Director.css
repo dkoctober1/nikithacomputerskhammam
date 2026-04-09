@@ -1,0 +1,94 @@
+.director-container {
+  display: grid;
+  gap: 3rem;
+  align-items: center;
+}
+
+.director-image-wrapper {
+  position: relative;
+  max-width: 450px;
+  margin: 0 auto;
+}
+
+.director-img {
+  height: 500px;
+  border-radius: 1rem;
+  box-shadow: var(--shadow-lg);
+}
+
+.director-info-card {
+  position: absolute;
+  bottom: -20px;
+  right: -20px;
+  background: white;
+  padding: 1.5rem 2rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+  border-left: 4px solid var(--primary);
+  z-index: 10;
+}
+
+.director-info-card h4 {
+  font-size: 1.25rem;
+  color: var(--text-dark);
+  margin-bottom: 0.25rem;
+}
+
+.director-info-card p {
+  color: var(--primary);
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.director-message {
+  position: relative;
+  padding: 2rem;
+  background-color: var(--bg-gray);
+  border-radius: var(--radius);
+}
+
+.message-quote {
+  font-size: 8rem;
+  line-height: 1;
+  color: var(--primary);
+  opacity: 0.1;
+  position: absolute;
+  top: -20px;
+  left: 20px;
+  font-family: serif;
+}
+
+.director-message h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-dark);
+  position: relative;
+  z-index: 1;
+}
+
+.director-message p {
+  color: var(--text-gray);
+  margin-bottom: 1.5rem;
+  font-size: 1.05rem;
+  position: relative;
+  z-index: 1;
+}
+
+.director-signature {
+  margin-top: 2rem;
+  border-top: 1px solid var(--border-color);
+  padding-top: 1rem;
+}
+
+.signature-text {
+  font-family: 'Brush Script MT', cursive;
+  font-size: 2rem;
+  color: var(--primary);
+}
+
+@media (min-width: 1024px) {
+  .director-container {
+    grid-template-columns: 2fr 3fr;
+    gap: 5rem;
+  }
+}

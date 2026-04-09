@@ -1,0 +1,119 @@
+.drawer-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  opacity: 0;
+  animation: fadeIn 0.3s ease forwards;
+}
+
+.course-drawer {
+  position: fixed;
+  top: 0;
+  right: -500px;
+  width: 100%;
+  max-width: 450px;
+  height: 100vh;
+  background-color: var(--bg-color);
+  z-index: 1001;
+  box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  transition: right 0.3s ease;
+}
+
+.course-drawer.open {
+  animation: slideIn 0.3s ease forwards;
+}
+
+.drawer-header {
+  padding: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border-color);
+  background-color: var(--secondary);
+  color: white;
+}
+
+.drawer-header h2 {
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.drawer-close {
+  background: none;
+  color: white;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s;
+}
+
+.drawer-close:hover {
+  transform: rotate(90deg);
+}
+
+.drawer-content {
+  padding: 1.5rem;
+  overflow-y: auto;
+  flex-grow: 1;
+}
+
+.drawer-section {
+  margin-bottom: 2rem;
+}
+
+.drawer-section h3 {
+  color: var(--secondary);
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  border-bottom: 2px solid var(--primary);
+  display: inline-block;
+  padding-bottom: 0.2rem;
+}
+
+.drawer-section p {
+  color: var(--text-gray);
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.drawer-modules {
+  list-style: none;
+  padding: 0;
+}
+
+.drawer-modules li {
+  padding: 0.75rem;
+  background-color: var(--bg-gray);
+  margin-bottom: 0.5rem;
+  border-radius: var(--radius);
+  color: var(--text-dark);
+  font-weight: 500;
+  border-left: 4px solid var(--primary);
+}
+
+.drawer-actions {
+  margin-top: auto;
+  padding-top: 2rem;
+  text-align: center;
+}
+
+.mcq-action-btn {
+  width: 100%;
+  font-size: 1.1rem;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+@keyframes slideIn {
+  to { right: 0; }
+}
